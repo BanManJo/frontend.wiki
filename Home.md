@@ -2,9 +2,9 @@ Welcome to the frontend wiki!
 
 ## 환경 세팅
 
-1. node 설치 (v14.17.0)
-→ [https://nodejs.org/ko/download/](https://nodejs.org/ko/download/)
-→ npm (v6.14.13)
+1. node 설치 (v14.17.0)  
+→ [https://nodejs.org/ko/download/](https://nodejs.org/ko/download/)  
+→ npm (v6.14.13)  
 2. npm init
 → 노드 프로젝트 초기화
 → node가 프롬프트에서 프로젝트 이름, 설명 등 설정할 수 있는 입력을 받는다. 모두 enter 혹은 임의 설정
