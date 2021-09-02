@@ -130,12 +130,12 @@ npm i --also=dev
 npm run dev
 ```
 
-## web3 연동
+##web3 연동
 
 1. web3 설치
->npm install web3
+npm install web3
 
-2. package.json 파일에 dependencies에 web3 추가 확인.
+2. package.json 파일 dependencies에 web3 추가 확인.
 
 "dependencies": {
 
@@ -145,7 +145,7 @@ npm run dev
 
 },
 
-3. index.html 파일에 <script>부분 추가 .
+3. index.html 파일 <head>부분에 <script>부분 추가 .
 
 <head>
 
