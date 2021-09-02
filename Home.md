@@ -152,3 +152,15 @@ npm install web3
 <script src="node_modules/web3/dist/web3.min.js"></script>
 
 </head>
+
+## 메타마스크 설치
+
+[https://metamask.io/download.html](https://metamask.io/download.html)
+
+1. Install MetaMask for Chrome
+2. Add to Chrome
+3. 확장프로그램 추가
+4. 메타마스크 실행
+5. 이더리움 메인넷에서 Ropsten network로 변경
+6. 지갑 주소 복사
+7. 웹페이지 주소 입력란에 붙여넣기 후 계정 잔액 나오는지 확인.
