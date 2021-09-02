@@ -130,7 +130,7 @@ npm i --also=dev
 npm run dev
 ```
 
-##web3 연동
+## web3 연동
 
 1. web3 설치
 npm install web3
