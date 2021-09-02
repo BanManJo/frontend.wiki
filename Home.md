@@ -1,5 +1,5 @@
 Welcome to the frontend wiki!
-![IMG_9689.JPG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed9b889c-1a5d-4522-92d4-9d096a8a11c4/IMG_9689.jpg)
+
 ## 환경 세팅
 
 1. node 설치 (v14.17.0)  
