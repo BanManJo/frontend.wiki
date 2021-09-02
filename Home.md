@@ -129,3 +129,26 @@ npm i --also=dev
 // 4. run the projects
 npm run dev
 ```
+
+## web3 연동
+
+1. web3 설치
+>npm install web3
+
+2. package.json 파일에 dependencies에 web3 추가 확인.
+
+"dependencies": {
+
+"vue": "^2.6.14",
+
+"web3": "^1.5.2"
+
+},
+
+3. index.html 파일에 <script>부분 추가 .
+
+<head>
+
+<script src="node_modules/web3/dist/web3.min.js"></script>
+
+</head>
