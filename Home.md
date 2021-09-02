@@ -167,7 +167,8 @@ npm install web3
 
 참고) test.js 파일 메타마스크 연결 코드 부분 
 
-`window.addEventListener("load", function() {
+```jsx
+   window.addEventListener("load", function() {
   if (typeof web3 !== "undefined") {
     console.log("Web3 Detected! " + web3.currentProvider.constructor.name);
     window.web3 = new Web3(web3.currentProvider);
@@ -179,4 +180,6 @@ npm install web3
       )
     );
   }
-});`
+});
+    ```
+
