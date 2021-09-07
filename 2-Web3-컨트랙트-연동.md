@@ -45,4 +45,4 @@ function getContract() {
 ```
 const address = "0x3eA2073DE1aaAA3A03D189eC5114F15e5f555021";
 ```
-0x3eA2073DE1aaAA3A03D189eC5114F15e5f555021 주소 부분 자신의 ganache 계정 주소로 변경
+"0x3eA2073DE1aaAA3A03D189eC5114F15e5f555021" 부분 자신의 ganache 계정 주소로 변경
