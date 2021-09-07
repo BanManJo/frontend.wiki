@@ -27,7 +27,7 @@ C:\Users\admin\gitFolder\frontend> mkdir contracts
 ```
 
 ### 배포가 완료된 Demo.json 파일 가져오기
-1. chainserver/build\contracts 안에 있는 Demo.json 파일 복사
+1. chainserver/build/contracts 안에 있는 Demo.json 파일 복사
 2. frontend/contracts 에 붙여넣기
 
 ### test.js 파일 주소 수정
