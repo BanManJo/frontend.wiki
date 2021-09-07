@@ -5,6 +5,7 @@
 - vue-loader
 - webpack
 - webpack-dev-server
+- web3
 ## Node 설치
 ### nvm (Node Version Manager) 설치
 ```
