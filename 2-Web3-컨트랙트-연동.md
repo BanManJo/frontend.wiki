@@ -18,6 +18,7 @@ npm install web3
 ---
 ## 배포한 contract 불러오기
 ### frontend 폴더 안에 contracts 파일 생성
+**경로주의! (frontend 프로젝트 폴더 안)**
 ```
 C:\Users\admin\gitFolder\frontend> mkdir contracts
 ```
