@@ -1,10 +1,9 @@
-## web3 연동
-
-1. web3 설치
+### web3 설치
+```
 npm install web3
-
-2. package.json 파일 dependencies에 web3 추가 확인.
-
+```
+### package.json 파일 dependencies에 web3 설치 확인
+```
 "dependencies": {
 
 "vue": "^2.6.14",
@@ -12,11 +11,12 @@ npm install web3
 "web3": "^1.5.2"
 
 },
-
-3. index.html 파일 <head>부분에 <script>부분 추가 .
+```
+### index.html 파일 <head>부분에 <script>부분 추가
 
 <head>
-
+```
 <script src="node_modules/web3/dist/web3.min.js"></script>
 
 </head>
+```
