@@ -66,5 +66,8 @@ function onCallMethodBtn(event) {
 ```
 ### Test
 1. localhost:9000 (프로젝트 실행 후)
+```
+npm run dev
+```
 2. '컨트랙트 함수 테스트' 버튼 클릭
 3. Success 알람 확인.
