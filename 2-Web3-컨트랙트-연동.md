@@ -44,7 +44,7 @@ function getContractWithFetch() {
 ```
 const address = "0x3eA2073DE1aaAA3A03D189eC5114F15e5f555021";
 ```
-"0x3eA2073DE1aaAA3A03D189eC5114F15e5f555021" 부분 자신의 ganache 계정 주소로 변경
+"0x3eA2073DE1aaAA3A03D189eC5114F15e5f555021" 부분 자신이 배포한 Demo contract 주소로 변경
 ## contract method 호출
 ### 컨트랙트 testing 함수 코드
 ```jsx
